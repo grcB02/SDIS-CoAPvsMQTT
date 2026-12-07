@@ -1,0 +1,335 @@
+
+=== SESSÃO INICIADA PELO C++ EM: Sat Dec  5 20:46:04 2026
+2026-12-05 20:46:04: mosquitto version 2.0.22 starting
+2026-12-05 20:46:04: Config loaded from meu_mosquitto.conf.
+2026-12-05 20:46:04: Opening ipv4 listen socket on port 1883.
+2026-12-05 20:46:04: Error: Address already in use
+
+=== SESSÃO INICIADA PELO C++ EM: Sat Dec  5 20:47:35 2026
+2026-12-05 20:47:35: mosquitto version 2.0.22 starting
+2026-12-05 20:47:35: Config loaded from meu_mosquitto.conf.
+2026-12-05 20:47:35: Opening ipv4 listen socket on port 1883.
+2026-12-05 20:47:35: Error: Address already in use
+
+=== SESSÃO INICIADA PELO C++ EM: Sat Dec  5 20:47:43 2026
+2026-12-05 20:47:43: mosquitto version 2.0.22 starting
+2026-12-05 20:47:43: Config loaded from meu_mosquitto.conf.
+2026-12-05 20:47:43: Opening ipv4 listen socket on port 1883.
+2026-12-05 20:47:43: Error: Address already in use
+
+=== SESSÃO INICIADA PELO C++ EM: Sat Dec  5 20:47:59 2026
+2026-12-05 20:47:59: mosquitto version 2.0.22 starting
+2026-12-05 20:47:59: Config loaded from meu_mosquitto.conf.
+2026-12-05 20:47:59: Opening ipv4 listen socket on port 1883.
+2026-12-05 20:47:59: Error: Address already in use
+
+=== SESSÃO INICIADA PELO C++ EM: Sat Dec  5 20:51:44 2026
+2026-12-05 20:51:44: mosquitto version 2.0.22 starting
+2026-12-05 20:51:44: Config loaded from meu_mosquitto.conf.
+2026-12-05 20:51:44: Opening ipv4 listen socket on port 1883.
+2026-12-05 20:51:44: Error: Address already in use
+
+=== SESSÃO INICIADA PELO C++ EM: Sat Dec  5 20:52:27 2026
+2026-12-05 20:52:27: mosquitto version 2.0.22 starting
+2026-12-05 20:52:27: Config loaded from meu_mosquitto.conf.
+2026-12-05 20:52:27: Opening ipv4 listen socket on port 1883.
+2026-12-05 20:52:27: Opening ipv6 listen socket on port 1883.
+2026-12-05 20:52:27: mosquitto version 2.0.22 running
+2026-12-05 20:53:47: mosquitto version 2.0.22 terminating
+
+=== SESSÃO INICIADA PELO C++ EM: Sat Dec  5 20:53:51 2026
+2026-12-05 20:53:51: mosquitto version 2.0.22 starting
+2026-12-05 20:53:51: Config loaded from meu_mosquitto.conf.
+2026-12-05 20:53:51: Opening ipv4 listen socket on port 1883.
+2026-12-05 20:53:51: Opening ipv6 listen socket on port 1883.
+2026-12-05 20:53:51: mosquitto version 2.0.22 running
+2026-12-05 20:54:33: mosquitto version 2.0.22 terminating
+
+=== SESSÃO INICIADA PELO C++ EM: Sat Dec  5 20:56:59 2026
+2026-12-05 20:56:59: mosquitto version 2.0.22 starting
+2026-12-05 20:56:59: Config loaded from meu_mosquitto.conf.
+2026-12-05 20:56:59: Opening ipv4 listen socket on port 1883.
+2026-12-05 20:56:59: Opening ipv6 listen socket on port 1883.
+2026-12-05 20:56:59: mosquitto version 2.0.22 running
+2026-12-05 20:57:09: New connection from ::1:37484 on port 1883.
+2026-12-05 20:57:09: Client <unknown> disconnected due to protocol error.
+2026-12-05 20:57:10: New connection from ::1:37488 on port 1883.
+2026-12-05 20:57:10: Client <unknown> disconnected due to protocol error.
+2026-12-05 20:57:12: New connection from ::1:60034 on port 1883.
+2026-12-05 20:57:12: Client <unknown> disconnected due to protocol error.
+2026-12-05 20:57:28: mosquitto version 2.0.22 terminating
+
+=== SESSÃO INICIADA PELO C++ EM: Sat Dec  5 20:57:31 2026
+2026-12-05 20:57:31: mosquitto version 2.0.22 starting
+2026-12-05 20:57:31: Config loaded from meu_mosquitto.conf.
+2026-12-05 20:57:31: Opening ipv4 listen socket on port 1883.
+2026-12-05 20:57:31: Opening ipv6 listen socket on port 1883.
+2026-12-05 20:57:31: mosquitto version 2.0.22 running
+2026-12-05 20:57:39: New connection from ::1:51000 on port 1883.
+2026-12-05 20:57:39: Client <unknown> disconnected due to protocol error.
+2026-12-05 20:57:40: New connection from ::1:51012 on port 1883.
+2026-12-05 20:57:40: Client <unknown> disconnected due to protocol error.
+2026-12-05 20:57:40: New connection from ::1:51026 on port 1883.
+2026-12-05 20:57:40: Client <unknown> disconnected due to protocol error.
+2026-12-05 20:57:41: New connection from ::1:42250 on port 1883.
+2026-12-05 20:57:41: Client <unknown> disconnected due to protocol error.
+2026-12-05 20:58:44: mosquitto version 2.0.22 terminating
+
+=== SESSÃO INICIADA PELO C++ EM: Sat Dec  5 20:58:48 2026
+2026-12-05 20:58:48: mosquitto version 2.0.22 starting
+2026-12-05 20:58:48: Config loaded from meu_mosquitto.conf.
+2026-12-05 20:58:48: Opening ipv4 listen socket on port 1883.
+2026-12-05 20:58:48: Opening ipv6 listen socket on port 1883.
+2026-12-05 20:58:48: mosquitto version 2.0.22 running
+2026-12-05 20:58:53: New connection from ::1:38836 on port 1883.
+2026-12-05 20:58:53: Client <unknown> disconnected due to protocol error.
+2026-12-05 20:58:54: New connection from ::1:38852 on port 1883.
+2026-12-05 20:58:54: Client <unknown> disconnected due to protocol error.
+2026-12-05 21:00:13: Reloading config.
+
+=== SESSÃO INICIADA PELO C++ EM: Mon Dec  7 10:34:58 2026
+2026-12-07 10:34:58: mosquitto version 2.0.22 starting
+2026-12-07 10:34:58: Config loaded from meu_mosquitto.conf.
+2026-12-07 10:34:58: Opening ipv4 listen socket on port 1883.
+2026-12-07 10:34:58: Error: Address already in use
+
+=== SESSÃO INICIADA PELO C++ EM: Mon Dec  7 10:37:01 2026
+2026-12-07 10:37:01: mosquitto version 2.0.22 starting
+2026-12-07 10:37:01: Config loaded from meu_mosquitto.conf.
+2026-12-07 10:37:01: Opening ipv4 listen socket on port 1883.
+2026-12-07 10:37:01: Opening ipv6 listen socket on port 1883.
+2026-12-07 10:37:01: mosquitto version 2.0.22 running
+2026-12-07 10:37:02: New connection from 127.0.0.1:43261 on port 1883.
+2026-12-07 10:37:02: New client connected from 127.0.0.1:43261 as leitor-mqtt-1796639822 (p2, c1, k60).
+2026-12-07 10:37:02: No will message specified.
+2026-12-07 10:37:02: Sending CONNACK to leitor-mqtt-1796639822 (0, 0)
+2026-12-07 10:37:02: Received SUBSCRIBE from leitor-mqtt-1796639822
+2026-12-07 10:37:02: 	sensor/dados (QoS 1)
+2026-12-07 10:37:02: leitor-mqtt-1796639822 1 sensor/dados
+2026-12-07 10:37:02: Sending SUBACK to leitor-mqtt-1796639822
+2026-12-07 10:37:03: New connection from 127.0.0.1:57672 on port 1883.
+2026-12-07 10:37:03: New client connected from 127.0.0.1:57672 as auto-20436EA1-ED61-8F11-B79B-5847125EA856 (p2, c1, k60).
+2026-12-07 10:37:03: No will message specified.
+2026-12-07 10:37:03: Sending CONNACK to auto-20436EA1-ED61-8F11-B79B-5847125EA856 (0, 0)
+2026-12-07 10:37:03: Received PUBLISH from auto-20436EA1-ED61-8F11-B79B-5847125EA856 (d0, q1, r0, m1, 'sensor/dados', ... (25 bytes))
+2026-12-07 10:37:03: Sending PUBLISH to leitor-mqtt-1796639822 (d0, q1, r0, m1, 'sensor/dados', ... (25 bytes))
+2026-12-07 10:37:03: Sending PUBACK to auto-20436EA1-ED61-8F11-B79B-5847125EA856 (m1, rc0)
+2026-12-07 10:37:03: Received PUBACK from leitor-mqtt-1796639822 (Mid: 1, RC:0)
+2026-12-07 10:37:03: Received DISCONNECT from auto-20436EA1-ED61-8F11-B79B-5847125EA856
+2026-12-07 10:37:03: Client auto-20436EA1-ED61-8F11-B79B-5847125EA856 disconnected.
+2026-12-07 10:37:04: New connection from 127.0.0.1:53999 on port 1883.
+2026-12-07 10:37:04: New client connected from 127.0.0.1:53999 as node-1796639824 (p2, c1, k60).
+2026-12-07 10:37:04: No will message specified.
+2026-12-07 10:37:04: Sending CONNACK to node-1796639824 (0, 0)
+2026-12-07 10:37:04: Received PUBLISH from node-1796639824 (d0, q1, r0, m1, 'sensor/dados', ... (85 bytes))
+2026-12-07 10:37:04: Sending PUBLISH to leitor-mqtt-1796639822 (d0, q1, r0, m2, 'sensor/dados', ... (85 bytes))
+2026-12-07 10:37:04: Sending PUBACK to node-1796639824 (m1, rc0)
+2026-12-07 10:37:04: Received PUBACK from leitor-mqtt-1796639822 (Mid: 2, RC:0)
+2026-12-07 10:37:04: Received PUBLISH from node-1796639824 (d0, q1, r0, m2, 'sensor/dados', ... (85 bytes))
+2026-12-07 10:37:04: Sending PUBLISH to leitor-mqtt-1796639822 (d0, q1, r0, m3, 'sensor/dados', ... (85 bytes))
+2026-12-07 10:37:04: Sending PUBACK to node-1796639824 (m2, rc0)
+2026-12-07 10:37:04: Received PUBACK from leitor-mqtt-1796639822 (Mid: 3, RC:0)
+2026-12-07 10:37:04: Received PUBLISH from node-1796639824 (d0, q1, r0, m3, 'sensor/dados', ... (85 bytes))
+2026-12-07 10:37:04: Sending PUBLISH to leitor-mqtt-1796639822 (d0, q1, r0, m4, 'sensor/dados', ... (85 bytes))
+2026-12-07 10:37:04: Sending PUBACK to node-1796639824 (m3, rc0)
+2026-12-07 10:37:04: Received PUBACK from leitor-mqtt-1796639822 (Mid: 4, RC:0)
+2026-12-07 10:37:04: Received PUBLISH from node-1796639824 (d0, q1, r0, m4, 'sensor/dados', ... (85 bytes))
+2026-12-07 10:37:04: Sending PUBLISH to leitor-mqtt-1796639822 (d0, q1, r0, m5, 'sensor/dados', ... (85 bytes))
+2026-12-07 10:37:04: Sending PUBACK to node-1796639824 (m4, rc0)
+2026-12-07 10:37:04: Received PUBACK from leitor-mqtt-1796639822 (Mid: 5, RC:0)
+2026-12-07 10:37:05: Received PUBLISH from node-1796639824 (d0, q1, r0, m5, 'sensor/dados', ... (85 bytes))
+2026-12-07 10:37:05: Sending PUBLISH to leitor-mqtt-1796639822 (d0, q1, r0, m6, 'sensor/dados', ... (85 bytes))
+2026-12-07 10:37:05: Sending PUBACK to node-1796639824 (m5, rc0)
+2026-12-07 10:37:05: Received PUBACK from leitor-mqtt-1796639822 (Mid: 6, RC:0)
+2026-12-07 10:37:06: Received DISCONNECT from node-1796639824
+2026-12-07 10:37:06: Client node-1796639824 disconnected.
+2026-12-07 10:37:07: Received DISCONNECT from leitor-mqtt-1796639822
+2026-12-07 10:37:07: Client leitor-mqtt-1796639822 disconnected.
+2026-12-07 10:37:07: mosquitto version 2.0.22 terminating
+
+=== SESSÃO INICIADA PELO C++ EM: Mon Dec  7 10:40:52 2026
+2026-12-07 10:40:52: mosquitto version 2.0.22 starting
+2026-12-07 10:40:52: Config loaded from meu_mosquitto.conf.
+2026-12-07 10:40:52: Opening ipv4 listen socket on port 1883.
+2026-12-07 10:40:52: Opening ipv6 listen socket on port 1883.
+2026-12-07 10:40:52: mosquitto version 2.0.22 running
+2026-12-07 10:41:03: New connection from 127.0.0.1:40837 on port 1883.
+2026-12-07 10:41:03: New client connected from 127.0.0.1:40837 as rt-leitor-1796640063 (p2, c1, k60).
+2026-12-07 10:41:03: No will message specified.
+2026-12-07 10:41:03: Sending CONNACK to rt-leitor-1796640063 (0, 0)
+2026-12-07 10:41:03: Received SUBSCRIBE from rt-leitor-1796640063
+2026-12-07 10:41:03: 	sensor/ping (QoS 1)
+2026-12-07 10:41:03: rt-leitor-1796640063 1 sensor/ping
+2026-12-07 10:41:03: Sending SUBACK to rt-leitor-1796640063
+2026-12-07 10:41:03: New connection from 127.0.0.1:58605 on port 1883.
+2026-12-07 10:41:03: New client connected from 127.0.0.1:58605 as rt-no1-1796640063 (p2, c1, k60).
+2026-12-07 10:41:03: No will message specified.
+2026-12-07 10:41:03: Sending CONNACK to rt-no1-1796640063 (0, 0)
+2026-12-07 10:41:03: Received SUBSCRIBE from rt-no1-1796640063
+2026-12-07 10:41:03: 	sensor/pong (QoS 1)
+2026-12-07 10:41:03: rt-no1-1796640063 1 sensor/pong
+2026-12-07 10:41:03: Sending SUBACK to rt-no1-1796640063
+2026-12-07 10:41:03: Received PUBLISH from rt-no1-1796640063 (d0, q1, r0, m2, 'sensor/ping', ... (5 bytes))
+2026-12-07 10:41:03: Sending PUBLISH to rt-leitor-1796640063 (d0, q1, r0, m1, 'sensor/ping', ... (5 bytes))
+2026-12-07 10:41:03: Sending PUBACK to rt-no1-1796640063 (m2, rc0)
+2026-12-07 10:41:03: Received PUBLISH from rt-leitor-1796640063 (d0, q1, r0, m2, 'sensor/pong', ... (5 bytes))
+2026-12-07 10:41:03: Sending PUBLISH to rt-no1-1796640063 (d0, q1, r0, m1, 'sensor/pong', ... (5 bytes))
+2026-12-07 10:41:03: Sending PUBACK to rt-leitor-1796640063 (m2, rc0)
+2026-12-07 10:41:03: Received PUBACK from rt-leitor-1796640063 (Mid: 1, RC:0)
+2026-12-07 10:41:03: Received PUBACK from rt-no1-1796640063 (Mid: 1, RC:0)
+2026-12-07 10:41:04: Received PUBLISH from rt-no1-1796640063 (d0, q1, r0, m3, 'sensor/ping', ... (5 bytes))
+2026-12-07 10:41:04: Sending PUBLISH to rt-leitor-1796640063 (d0, q1, r0, m2, 'sensor/ping', ... (5 bytes))
+2026-12-07 10:41:04: Sending PUBACK to rt-no1-1796640063 (m3, rc0)
+2026-12-07 10:41:04: Received PUBLISH from rt-leitor-1796640063 (d0, q1, r0, m3, 'sensor/pong', ... (5 bytes))
+2026-12-07 10:41:04: Sending PUBLISH to rt-no1-1796640063 (d0, q1, r0, m2, 'sensor/pong', ... (5 bytes))
+2026-12-07 10:41:04: Sending PUBACK to rt-leitor-1796640063 (m3, rc0)
+2026-12-07 10:41:04: Received PUBACK from rt-leitor-1796640063 (Mid: 2, RC:0)
+2026-12-07 10:41:04: Received PUBACK from rt-no1-1796640063 (Mid: 2, RC:0)
+2026-12-07 10:41:04: Received PUBLISH from rt-no1-1796640063 (d0, q1, r0, m4, 'sensor/ping', ... (5 bytes))
+2026-12-07 10:41:04: Sending PUBLISH to rt-leitor-1796640063 (d0, q1, r0, m3, 'sensor/ping', ... (5 bytes))
+2026-12-07 10:41:04: Sending PUBACK to rt-no1-1796640063 (m4, rc0)
+2026-12-07 10:41:04: Received PUBLISH from rt-leitor-1796640063 (d0, q1, r0, m4, 'sensor/pong', ... (5 bytes))
+2026-12-07 10:41:04: Sending PUBLISH to rt-no1-1796640063 (d0, q1, r0, m3, 'sensor/pong', ... (5 bytes))
+2026-12-07 10:41:04: Sending PUBACK to rt-leitor-1796640063 (m4, rc0)
+2026-12-07 10:41:04: Received PUBACK from rt-leitor-1796640063 (Mid: 3, RC:0)
+2026-12-07 10:41:05: Received PUBACK from rt-no1-1796640063 (Mid: 3, RC:0)
+2026-12-07 10:41:05: Received PUBLISH from rt-no1-1796640063 (d0, q1, r0, m5, 'sensor/ping', ... (5 bytes))
+2026-12-07 10:41:05: Sending PUBLISH to rt-leitor-1796640063 (d0, q1, r0, m4, 'sensor/ping', ... (5 bytes))
+2026-12-07 10:41:05: Sending PUBACK to rt-no1-1796640063 (m5, rc0)
+2026-12-07 10:41:05: Received PUBLISH from rt-leitor-1796640063 (d0, q1, r0, m5, 'sensor/pong', ... (5 bytes))
+2026-12-07 10:41:05: Sending PUBLISH to rt-no1-1796640063 (d0, q1, r0, m4, 'sensor/pong', ... (5 bytes))
+2026-12-07 10:41:05: Sending PUBACK to rt-leitor-1796640063 (m5, rc0)
+2026-12-07 10:41:05: Received PUBACK from rt-leitor-1796640063 (Mid: 4, RC:0)
+2026-12-07 10:41:05: Received PUBACK from rt-no1-1796640063 (Mid: 4, RC:0)
+2026-12-07 10:41:06: Received PUBLISH from rt-no1-1796640063 (d0, q1, r0, m6, 'sensor/ping', ... (5 bytes))
+2026-12-07 10:41:06: Sending PUBLISH to rt-leitor-1796640063 (d0, q1, r0, m5, 'sensor/ping', ... (5 bytes))
+2026-12-07 10:41:06: Sending PUBACK to rt-no1-1796640063 (m6, rc0)
+2026-12-07 10:41:06: Received PUBLISH from rt-leitor-1796640063 (d0, q1, r0, m6, 'sensor/pong', ... (5 bytes))
+2026-12-07 10:41:06: Sending PUBLISH to rt-no1-1796640063 (d0, q1, r0, m5, 'sensor/pong', ... (5 bytes))
+2026-12-07 10:41:06: Sending PUBACK to rt-leitor-1796640063 (m6, rc0)
+2026-12-07 10:41:06: Received PUBACK from rt-leitor-1796640063 (Mid: 5, RC:0)
+2026-12-07 10:41:06: Received PUBACK from rt-no1-1796640063 (Mid: 5, RC:0)
+2026-12-07 10:41:06: Received DISCONNECT from rt-no1-1796640063
+2026-12-07 10:41:06: Client rt-no1-1796640063 disconnected.
+2026-12-07 10:41:07: Received DISCONNECT from rt-leitor-1796640063
+2026-12-07 10:41:07: Client rt-leitor-1796640063 disconnected.
+
+=== SESSÃO INICIADA PELO C++ EM: Mon Dec  7 11:10:54 2026
+2026-12-07 11:10:54: mosquitto version 2.0.22 starting
+2026-12-07 11:10:54: Config loaded from meu_mosquitto.conf.
+2026-12-07 11:10:54: Opening ipv4 listen socket on port 1883.
+2026-12-07 11:10:54: Opening ipv6 listen socket on port 1883.
+2026-12-07 11:10:54: mosquitto version 2.0.22 running
+2026-12-07 11:11:18: mosquitto version 2.0.22 terminating
+
+=== SESSÃO INICIADA PELO C++ EM: Mon Dec  7 11:11:19 2026
+2026-12-07 11:11:19: mosquitto version 2.0.22 starting
+2026-12-07 11:11:19: Config loaded from meu_mosquitto.conf.
+2026-12-07 11:11:19: Opening ipv4 listen socket on port 1883.
+2026-12-07 11:11:19: Opening ipv6 listen socket on port 1883.
+2026-12-07 11:11:19: mosquitto version 2.0.22 running
+2026-12-07 11:11:20: New connection from 127.0.0.1:60309 on port 1883.
+2026-12-07 11:11:20: New client connected from 127.0.0.1:60309 as recetor-1796641880 (p2, c1, k60).
+2026-12-07 11:11:20: No will message specified.
+2026-12-07 11:11:20: Sending CONNACK to recetor-1796641880 (0, 0)
+2026-12-07 11:11:20: Received SUBSCRIBE from recetor-1796641880
+2026-12-07 11:11:20: 	sensor/dados (QoS 1)
+2026-12-07 11:11:20: recetor-1796641880 1 sensor/dados
+2026-12-07 11:11:20: Sending SUBACK to recetor-1796641880
+2026-12-07 11:11:21: New connection from 127.0.0.1:59462 on port 1883.
+2026-12-07 11:11:21: New client connected from 127.0.0.1:59462 as auto-A452C918-8E40-E9B9-186A-03B2189317DA (p2, c1, k60).
+2026-12-07 11:11:21: No will message specified.
+2026-12-07 11:11:21: Sending CONNACK to auto-A452C918-8E40-E9B9-186A-03B2189317DA (0, 0)
+2026-12-07 11:11:21: Received PUBLISH from auto-A452C918-8E40-E9B9-186A-03B2189317DA (d0, q1, r0, m1, 'sensor/dados', ... (25 bytes))
+2026-12-07 11:11:21: Sending PUBLISH to recetor-1796641880 (d0, q1, r0, m1, 'sensor/dados', ... (25 bytes))
+2026-12-07 11:11:21: Sending PUBACK to auto-A452C918-8E40-E9B9-186A-03B2189317DA (m1, rc0)
+2026-12-07 11:11:21: Received PUBACK from recetor-1796641880 (Mid: 1, RC:0)
+2026-12-07 11:11:21: Received DISCONNECT from auto-A452C918-8E40-E9B9-186A-03B2189317DA
+2026-12-07 11:11:21: Client auto-A452C918-8E40-E9B9-186A-03B2189317DA disconnected.
+2026-12-07 11:11:22: New connection from 127.0.0.1:44113 on port 1883.
+2026-12-07 11:11:22: New client connected from 127.0.0.1:44113 as node-1796641882 (p2, c1, k60).
+2026-12-07 11:11:22: No will message specified.
+2026-12-07 11:11:22: Sending CONNACK to node-1796641882 (0, 0)
+2026-12-07 11:11:22: Received PUBLISH from node-1796641882 (d0, q1, r0, m1, 'sensor/dados', ... (85 bytes))
+2026-12-07 11:11:22: Sending PUBLISH to recetor-1796641880 (d0, q1, r0, m2, 'sensor/dados', ... (85 bytes))
+2026-12-07 11:11:22: Sending PUBACK to node-1796641882 (m1, rc0)
+2026-12-07 11:11:22: Received PUBACK from recetor-1796641880 (Mid: 2, RC:0)
+2026-12-07 11:11:22: Received PUBLISH from node-1796641882 (d0, q1, r0, m2, 'sensor/dados', ... (85 bytes))
+2026-12-07 11:11:22: Sending PUBLISH to recetor-1796641880 (d0, q1, r0, m3, 'sensor/dados', ... (85 bytes))
+2026-12-07 11:11:22: Sending PUBACK to node-1796641882 (m2, rc0)
+2026-12-07 11:11:22: Received PUBACK from recetor-1796641880 (Mid: 3, RC:0)
+2026-12-07 11:11:22: Received PUBLISH from node-1796641882 (d0, q1, r0, m3, 'sensor/dados', ... (85 bytes))
+2026-12-07 11:11:22: Sending PUBLISH to recetor-1796641880 (d0, q1, r0, m4, 'sensor/dados', ... (85 bytes))
+2026-12-07 11:11:22: Sending PUBACK to node-1796641882 (m3, rc0)
+2026-12-07 11:11:22: Received PUBACK from recetor-1796641880 (Mid: 4, RC:0)
+2026-12-07 11:11:23: Received PUBLISH from node-1796641882 (d0, q1, r0, m4, 'sensor/dados', ... (85 bytes))
+2026-12-07 11:11:23: Sending PUBLISH to recetor-1796641880 (d0, q1, r0, m5, 'sensor/dados', ... (85 bytes))
+2026-12-07 11:11:23: Sending PUBACK to node-1796641882 (m4, rc0)
+2026-12-07 11:11:23: Received PUBACK from recetor-1796641880 (Mid: 5, RC:0)
+2026-12-07 11:11:23: Received PUBLISH from node-1796641882 (d0, q1, r0, m5, 'sensor/dados', ... (85 bytes))
+2026-12-07 11:11:23: Sending PUBLISH to recetor-1796641880 (d0, q1, r0, m6, 'sensor/dados', ... (85 bytes))
+2026-12-07 11:11:23: Sending PUBACK to node-1796641882 (m5, rc0)
+2026-12-07 11:11:23: Received PUBACK from recetor-1796641880 (Mid: 6, RC:0)
+2026-12-07 11:11:24: Received DISCONNECT from node-1796641882
+2026-12-07 11:11:24: Client node-1796641882 disconnected.
+2026-12-07 11:11:24: New connection from 127.0.0.1:53007 on port 1883.
+2026-12-07 11:11:24: New client connected from 127.0.0.1:53007 as rt-leitor-1796641884 (p2, c1, k60).
+2026-12-07 11:11:24: No will message specified.
+2026-12-07 11:11:24: Sending CONNACK to rt-leitor-1796641884 (0, 0)
+2026-12-07 11:11:24: Received SUBSCRIBE from rt-leitor-1796641884
+2026-12-07 11:11:24: 	sensor/ping (QoS 1)
+2026-12-07 11:11:24: rt-leitor-1796641884 1 sensor/ping
+2026-12-07 11:11:24: Sending SUBACK to rt-leitor-1796641884
+2026-12-07 11:11:25: New connection from 127.0.0.1:42475 on port 1883.
+2026-12-07 11:11:25: New client connected from 127.0.0.1:42475 as rt-no1-1796641885 (p2, c1, k60).
+2026-12-07 11:11:25: No will message specified.
+2026-12-07 11:11:25: Sending CONNACK to rt-no1-1796641885 (0, 0)
+2026-12-07 11:11:25: Received SUBSCRIBE from rt-no1-1796641885
+2026-12-07 11:11:25: 	sensor/pong (QoS 1)
+2026-12-07 11:11:25: rt-no1-1796641885 1 sensor/pong
+2026-12-07 11:11:25: Sending SUBACK to rt-no1-1796641885
+2026-12-07 11:11:25: Received PUBLISH from rt-no1-1796641885 (d0, q1, r0, m2, 'sensor/ping', ... (5 bytes))
+2026-12-07 11:11:25: Sending PUBLISH to rt-leitor-1796641884 (d0, q1, r0, m1, 'sensor/ping', ... (5 bytes))
+2026-12-07 11:11:25: Sending PUBACK to rt-no1-1796641885 (m2, rc0)
+2026-12-07 11:11:25: Received PUBLISH from rt-leitor-1796641884 (d0, q1, r0, m2, 'sensor/pong', ... (5 bytes))
+2026-12-07 11:11:25: Sending PUBLISH to rt-no1-1796641885 (d0, q1, r0, m1, 'sensor/pong', ... (5 bytes))
+2026-12-07 11:11:25: Sending PUBACK to rt-leitor-1796641884 (m2, rc0)
+2026-12-07 11:11:25: Received PUBACK from rt-leitor-1796641884 (Mid: 1, RC:0)
+2026-12-07 11:11:25: Received PUBACK from rt-no1-1796641885 (Mid: 1, RC:0)
+2026-12-07 11:11:25: Received PUBLISH from rt-no1-1796641885 (d0, q1, r0, m3, 'sensor/ping', ... (5 bytes))
+2026-12-07 11:11:25: Sending PUBLISH to rt-leitor-1796641884 (d0, q1, r0, m2, 'sensor/ping', ... (5 bytes))
+2026-12-07 11:11:25: Sending PUBACK to rt-no1-1796641885 (m3, rc0)
+2026-12-07 11:11:25: Received PUBLISH from rt-leitor-1796641884 (d0, q1, r0, m3, 'sensor/pong', ... (5 bytes))
+2026-12-07 11:11:25: Sending PUBLISH to rt-no1-1796641885 (d0, q1, r0, m2, 'sensor/pong', ... (5 bytes))
+2026-12-07 11:11:25: Sending PUBACK to rt-leitor-1796641884 (m3, rc0)
+2026-12-07 11:11:25: Received PUBACK from rt-leitor-1796641884 (Mid: 2, RC:0)
+2026-12-07 11:11:25: Received PUBACK from rt-no1-1796641885 (Mid: 2, RC:0)
+2026-12-07 11:11:25: Received PUBLISH from rt-no1-1796641885 (d0, q1, r0, m4, 'sensor/ping', ... (5 bytes))
+2026-12-07 11:11:25: Sending PUBLISH to rt-leitor-1796641884 (d0, q1, r0, m3, 'sensor/ping', ... (5 bytes))
+2026-12-07 11:11:25: Sending PUBACK to rt-no1-1796641885 (m4, rc0)
+2026-12-07 11:11:25: Received PUBLISH from rt-leitor-1796641884 (d0, q1, r0, m4, 'sensor/pong', ... (5 bytes))
+2026-12-07 11:11:25: Sending PUBLISH to rt-no1-1796641885 (d0, q1, r0, m3, 'sensor/pong', ... (5 bytes))
+2026-12-07 11:11:25: Sending PUBACK to rt-leitor-1796641884 (m4, rc0)
+2026-12-07 11:11:25: Received PUBACK from rt-leitor-1796641884 (Mid: 3, RC:0)
+2026-12-07 11:11:25: Received PUBACK from rt-no1-1796641885 (Mid: 3, RC:0)
+2026-12-07 11:11:25: Received PUBLISH from rt-no1-1796641885 (d0, q1, r0, m5, 'sensor/ping', ... (5 bytes))
+2026-12-07 11:11:25: Sending PUBLISH to rt-leitor-1796641884 (d0, q1, r0, m4, 'sensor/ping', ... (5 bytes))
+2026-12-07 11:11:25: Sending PUBACK to rt-no1-1796641885 (m5, rc0)
+2026-12-07 11:11:25: Received PUBLISH from rt-leitor-1796641884 (d0, q1, r0, m5, 'sensor/pong', ... (5 bytes))
+2026-12-07 11:11:25: Sending PUBLISH to rt-no1-1796641885 (d0, q1, r0, m4, 'sensor/pong', ... (5 bytes))
+2026-12-07 11:11:25: Sending PUBACK to rt-leitor-1796641884 (m5, rc0)
+2026-12-07 11:11:25: Received PUBACK from rt-leitor-1796641884 (Mid: 4, RC:0)
+2026-12-07 11:11:25: Received PUBACK from rt-no1-1796641885 (Mid: 4, RC:0)
+2026-12-07 11:11:26: Received PUBLISH from rt-no1-1796641885 (d0, q1, r0, m6, 'sensor/ping', ... (5 bytes))
+2026-12-07 11:11:26: Sending PUBLISH to rt-leitor-1796641884 (d0, q1, r0, m5, 'sensor/ping', ... (5 bytes))
+2026-12-07 11:11:26: Sending PUBACK to rt-no1-1796641885 (m6, rc0)
+2026-12-07 11:11:26: Received PUBLISH from rt-leitor-1796641884 (d0, q1, r0, m6, 'sensor/pong', ... (5 bytes))
+2026-12-07 11:11:26: Sending PUBLISH to rt-no1-1796641885 (d0, q1, r0, m5, 'sensor/pong', ... (5 bytes))
+2026-12-07 11:11:26: Sending PUBACK to rt-leitor-1796641884 (m6, rc0)
+2026-12-07 11:11:26: Received PUBACK from rt-leitor-1796641884 (Mid: 5, RC:0)
+2026-12-07 11:11:26: Received PUBACK from rt-no1-1796641885 (Mid: 5, RC:0)
+2026-12-07 11:11:26: Received DISCONNECT from rt-no1-1796641885
+2026-12-07 11:11:26: Client rt-no1-1796641885 disconnected.
+2026-12-07 11:11:27: Received DISCONNECT from rt-leitor-1796641884
+2026-12-07 11:11:27: Client rt-leitor-1796641884 disconnected.
+2026-12-07 11:11:55: mosquitto version 2.0.22 terminating
