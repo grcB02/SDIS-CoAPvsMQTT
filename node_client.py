@@ -124,7 +124,8 @@ def run_mqtt(args):
             if msg_id is not None:
                 ack_times[msg_id] = t_ack
 
-    client = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2, client_id=f"node-{int(time.time())}")
+    # time.time_ns() garante IDs únicos mesmo quando vários nós arrancam no mesmo milissegundo
+    client = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2, client_id=f"node-{time.time_ns()}")
     client.on_connect = on_connect
     client.on_publish = on_publish
 
