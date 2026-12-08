@@ -184,8 +184,8 @@ async def run_coap_async(args):
     rows = []
     for msg_id in range(1, args.count + 1):
         payload, t_send = build_payload(msg_id, args.payload_size)
-        # Usamos PUT: o servidor deve responder 2.04 Changed
-        request = aiocoap.Message(code=aiocoap.PUT, uri=uri, payload=payload)
+        # Usamos POST: o servidor responde 2.04 Changed e guarda a leitura
+        request = aiocoap.Message(code=aiocoap.POST, uri=uri, payload=payload)
         # CON = confirmável (com ACK e retransmissões), NON = não confirmável
         if hasattr(aiocoap, "Reliable"):
             # versões recentes do aiocoap (>= 0.4.17)

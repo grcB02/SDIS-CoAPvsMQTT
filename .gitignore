@@ -1,0 +1,11 @@
+# CMake / build output
+build/
+CoAP_Server/build/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Editor / OS noise
+.DS_Store
